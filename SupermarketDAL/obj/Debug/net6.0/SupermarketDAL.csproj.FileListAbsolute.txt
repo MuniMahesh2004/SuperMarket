@@ -1,0 +1,14 @@
+C:\Users\reshma.arun\source\repos\SupermarketInterns\SupermarketDAL\bin\Debug\net6.0\SupermarketDAL.deps.json
+C:\Users\reshma.arun\source\repos\SupermarketInterns\SupermarketDAL\bin\Debug\net6.0\SupermarketDAL.runtimeconfig.json
+C:\Users\reshma.arun\source\repos\SupermarketInterns\SupermarketDAL\bin\Debug\net6.0\SupermarketDAL.dll
+C:\Users\reshma.arun\source\repos\SupermarketInterns\SupermarketDAL\bin\Debug\net6.0\SupermarketDAL.pdb
+C:\Users\reshma.arun\source\repos\SupermarketInterns\SupermarketDAL\obj\Debug\net6.0\SupermarketDAL.csproj.AssemblyReference.cache
+C:\Users\reshma.arun\source\repos\SupermarketInterns\SupermarketDAL\obj\Debug\net6.0\SupermarketDAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\reshma.arun\source\repos\SupermarketInterns\SupermarketDAL\obj\Debug\net6.0\SupermarketDAL.AssemblyInfoInputs.cache
+C:\Users\reshma.arun\source\repos\SupermarketInterns\SupermarketDAL\obj\Debug\net6.0\SupermarketDAL.AssemblyInfo.cs
+C:\Users\reshma.arun\source\repos\SupermarketInterns\SupermarketDAL\obj\Debug\net6.0\SupermarketDAL.csproj.CoreCompileInputs.cache
+C:\Users\reshma.arun\source\repos\SupermarketInterns\SupermarketDAL\obj\Debug\net6.0\SupermarketDAL.dll
+C:\Users\reshma.arun\source\repos\SupermarketInterns\SupermarketDAL\obj\Debug\net6.0\refint\SupermarketDAL.dll
+C:\Users\reshma.arun\source\repos\SupermarketInterns\SupermarketDAL\obj\Debug\net6.0\SupermarketDAL.pdb
+C:\Users\reshma.arun\source\repos\SupermarketInterns\SupermarketDAL\obj\Debug\net6.0\SupermarketDAL.genruntimeconfig.cache
+C:\Users\reshma.arun\source\repos\SupermarketInterns\SupermarketDAL\obj\Debug\net6.0\ref\SupermarketDAL.dll
